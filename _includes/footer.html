@@ -1,0 +1,31 @@
+<footer class="fixed-bottom" id="footer">
+  <div class="container">
+    <div class="row d-flex align-items-center">
+      <div class="col-sm-6">
+        <span class="text-muted">
+          &copy; {{ 'now' | date: "%Y" }} {{ site.author | default: site.title }}. All Rights Reserved.
+          Powered by <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a>
+          &amp; <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener noreferrer">al-folio</a>.
+        </span>
+      </div>
+      <div class="col-sm-6 text-right">
+        <span class="text-muted">
+          本サイトの記事・数理モデルは
+          <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ja" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>
+          の下で公開（学術的引用・非営利目的に限り許可）。
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       Goatcounter アクセス解析
+       tokyo-worker を Goatcounter 登録時のサイトコードに変更してください
+       例: tokyo-worker.goatcounter.com の場合 → data-goatcounter="https://tokyo-worker.goatcounter.com/count"
+  ====================================================== -->
+  <script
+    data-goatcounter="https://tokyo-worker.goatcounter.com/count"
+    async src="//gc.zgo.at/count.js">
+  </script>
+
+</footer>

@@ -1,0 +1,10 @@
+# 論文群の定義。群を増やすときは下にブロックを足す
+- id: other
+  order: 1
+  fallback: true
+  title: その他の記事
+  short: その他
+  question: まだ分類していない記事の置き場所。
+  summary: 分類前の記事です。
+  keywords: []
+  members: []

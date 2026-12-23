@@ -1,0 +1,213 @@
+---
+layout: default
+---
+
+<!-- Post navigation breadcrumb -->
+<div class="post-nav-bar mb-4 pb-2 border-bottom">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb bg-transparent p-0 mb-0">
+      <li class="breadcrumb-item">
+        <a href="{{ '/' | relative_url }}"><i class="fas fa-home mr-1"></i>Home</a>
+      </li>
+      {% if page.collection == 'ftpl' %}
+      <li class="breadcrumb-item"><a href="{{ '/ftpl/' | relative_url }}">FTPL</a></li>
+      {% endif %}
+      {% if page.guide_id %}
+      <li class="breadcrumb-item"><a href="{{ page.guide_url | relative_url }}">{{ page.guide_short | escape }}</a></li>
+      {% endif %}
+
+      <li class="breadcrumb-item active" aria-current="page">{{ page.title | truncate: 40 }}</li>
+    </ol>
+  </nav>
+</div>
+
+<!-- Post header -->
+<div class="post-header mb-5">
+  <div class="post-meta d-flex flex-wrap align-items-center mb-3">
+    <span class="post-date mr-3">
+      <i class="far fa-calendar-alt mr-1"></i>
+      {{ page.date | date: "%Y年%m月%d日" }}
+    </span>
+    {% if page.categories %}
+      {% for cat in page.categories %}
+      <span class="badge badge-primary-custom mr-1">{{ cat }}</span>
+      {% endfor %}
+    {% endif %}
+
+    <!-- =====================================================
+         Goatcounter ページ別 PV カウンター表示
+         このページの訪問者数バッジを記事ヘッダーに表示
+    ====================================================== -->
+    <span class="ml-auto">
+      <a href="https://tokyo-worker.goatcounter.com/" target="_blank" rel="noopener noreferrer"
+         title="このページの訪問者数" style="text-decoration:none;">
+        <img src="https://tokyo-worker.goatcounter.com/counter/{{ site.baseurl }}{{ page.url | remove_last: '/' }}.svg"
+             alt="Page Views"
+             style="height:36px; vertical-align:middle;">
+      </a>
+    </span>
+
+  </div>
+
+  {% if page.tags %}
+  <div class="post-tags mt-2">
+    {% for tag in page.tags %}
+    <span class="tag-badge">#{{ tag }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+
+{% if page.guide_id %}
+<!-- 論文群ガイドへの案内(全記事に自動で表示) -->
+<div class="guide-backlink mb-4">
+  <i class="fas fa-book-open mr-1"></i>
+  この記事は論文群ガイド
+  <a href="{{ page.guide_url | relative_url }}"><strong>{{ page.guide_title | escape }}</strong></a>
+  の一部です。系譜ツリー・読む順番・関連記事はそちらから。
+  {% if page.also_guides.size > 0 %}<span class="small text-muted">(関連：{% for a in page.also_guides %}<a href="{{ a.url | relative_url }}">{{ a.short | escape }}</a>{% unless forloop.last %}、{% endunless %}{% endfor %})</span>{% endif %}
+</div>
+{% endif %}
+
+<!-- KaTeX CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+
+<!-- Post content (full HTML from the original post) -->
+<div class="post-content-wrapper">
+  {{ content }}
+</div>
+
+<!-- KaTeX scripts (render math after content is in DOM) -->
+<script>
+  function loadScript(src) {
+    return new Promise(function(resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.head.appendChild(s);
+    });
+  }
+
+  loadScript('https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js')
+    .then(function() {
+      return loadScript('https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js');
+    })
+    .then(function() {
+      // kramdown (math_engine: mathjax) が出力する <script type="math/tex"> タグを処理する
+      document.querySelectorAll('script[type="math/tex"]').forEach(function(el) {
+        var span = document.createElement('span');
+        katex.render(el.textContent, span, { throwOnError: false, displayMode: false });
+        el.parentNode.replaceChild(span, el);
+      });
+      document.querySelectorAll('script[type="math/tex; mode=display"]').forEach(function(el) {
+        var div = document.createElement('div');
+        div.className = 'katex-display';
+        katex.render(el.textContent, div, { throwOnError: false, displayMode: true });
+        el.parentNode.replaceChild(div, el);
+      });
+
+      // フォールバック：プレーンテキストの $…$ / $$…$$ デリミタも処理する
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: '$$', right: '$$', display: true},
+          {left: '$',  right: '$',  display: false},
+          {left: '\\(', right: '\\)', display: false},
+          {left: '\\[', right: '\\]', display: true}
+        ],
+        throwOnError: false
+      });
+    });
+</script>
+
+<!-- Mermaid (render diagrams) -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    // Wrap bare ```mermaid code blocks (kramdown renders them as <code class="language-mermaid">)
+    document.querySelectorAll('pre > code.language-mermaid').forEach(function(code) {
+      var pre = code.parentElement;
+      var div = document.createElement('div');
+      div.className = 'mermaid';
+      div.textContent = code.textContent;
+      pre.parentNode.replaceChild(div, pre);
+    });
+
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'default',
+      flowchart: { useMaxWidth: true, htmlLabels: true },
+      securityLevel: 'loose'
+    });
+  });
+</script>
+
+<!-- Copyright / License block -->
+<div class="post-license mt-5 pt-4 border-top">
+  <div class="card bg-light border-0">
+    <div class="card-body py-3">
+      <p class="mb-1 small">
+        <i class="fas fa-copyright mr-1"></i>
+        <strong>&copy; {{ page.date | date: "%Y" }} {{ site.author }}</strong>. All Rights Reserved.
+      </p>
+      <p class="mb-1 small text-muted">
+        本記事および数理モデルの著作権は著者に帰属します。学術的リサーチ・引用・非営利目的の共有は
+        <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ja" target="_blank" rel="noopener noreferrer">
+          CC BY-NC-ND 4.0
+        </a>
+        の下で許可されます。商用利用・共同研究・モデルの拡張は別途ご相談ください。
+      </p>
+      <p class="mb-0 small text-muted">
+        <i class="fas fa-clock mr-1"></i>
+        First published: {{ page.date | date: "%Y-%m-%d" }} &nbsp;|&nbsp;
+        <i class="fas fa-link mr-1"></i>
+        <a href="{{ site.url }}{{ site.baseurl }}{{ page.url }}">{{ site.url }}{{ site.baseurl }}{{ page.url }}</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Post footer navigation -->
+<div class="post-footer mt-5 pt-4 border-top">
+  {% if page.collection == 'ftpl' %}
+  {% include ftpl_nav.html %}
+  {% else %}  
+
+  <div class="row">
+    <div class="col-6">
+      {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}" class="btn btn-outline-secondary btn-sm">
+        <i class="fas fa-chevron-left mr-1"></i> {{ page.previous.title | truncate: 30 }}
+      </a>
+      {% endif %}
+    </div>
+    <div class="col-6 text-right">
+      {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}" class="btn btn-outline-secondary btn-sm">
+        {{ page.next.title | truncate: 30 }} <i class="fas fa-chevron-right ml-1"></i>
+      </a>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
+    
+  <div class="text-center mt-3">
+    {% if page.guide_id %}<a href="{{ page.guide_url | relative_url }}" class="btn btn-outline-secondary btn-sm mr-2"><i class="fas fa-book-open mr-1"></i> 論文群ガイドへ</a>{% endif %}
+    <a href="{{ '/' | relative_url }}" class="btn btn-light btn-sm">
+      <i class="fas fa-list mr-1"></i> 記事一覧に戻る
+    </a>
+  </div>
+</div>
+
+<!-- =====================================================
+     giscus コメント欄
+     以下の 3 箇所を自分の値に書き換えてください：
+       1. data-repo         → "tokyo-worker/tokyo-worker.github.io"（そのまま）
+       2. data-repo-id      → giscus.app で取得した repo-id
+       3. data-category-id  → giscus.app で取得した category-id
+     取得手順は README_SETUP.md を参照してください。
+====================================================== -->
+<div class="post-comments mt-5 pt-4 border-top">
+  <h5 class="mb-4"><i class="fas fa-comments mr-2"></i>コメント</h5>
+  <!-- giscus: 新しいリポジトリ用に giscus.app で作った script をここに貼る -->
+</div>
