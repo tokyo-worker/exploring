@@ -1,17 +1,21 @@
 ---
 layout: post
-title: "Toward a General Theory of Consumerism（全訳・数理モデル解説）"
+title: 'Stiglitz (2008) "Toward a General Theory of Consumerism"（全訳・数理モデル解説）'
 subtitle: "Joseph E. Stiglitz (2008) — 『Revisiting Keynes』第3章（付録A〜Fの数理モデル完全収録）"
 date: 2026-12-24
-categories: \[economics, translation, keynes, microeconomics\]
-tags: \[Keynes, Stiglitz, consumerism, relative-consumption, leisure, endogenous-preferences, taxation\]
+categories: [economics, translation, keynes, microeconomics]
+tags: [Keynes, Stiglitz, consumerism, relative-consumption, leisure, endogenous-preferences, taxation]
+excerpt: "1. ケインズの週15時間労働が実現しなかった理由は、外生的・絶対的で独立な選好という仮定が現実と乖離しているためである。 2. 家庭生産・相対消費・協調失敗・内生的選好・中毒的消費・累進課税の6つの数理モデルで消費者主義を分析する。 3. 外部性や内生的選好の下では市場均衡が過剰労働・過少余暇に陥り、税制や協調による是正が厚生を改善し得る。"
 catalog:
-type: "数理モデル・翻訳"
-author: "Joseph E. Stiglitz"
-year: 2008
-source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 3"
-has_math_model: true
+  type: "数理モデル・翻訳"
+  author: "Joseph E. Stiglitz"
+  year: 2008
+  source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 3"
+  has_math_model: true
 ---
+
+**論文の内容**：1. ケインズの週15時間労働が実現しなかった理由は、外生的・絶対的で独立な選好という仮定が現実と乖離しているためである。 2. 家庭生産・相対消費・協調失敗・内生的選好・中毒的消費・累進課税の6つの数理モデルで消費者主義を分析する。 3. 外部性や内生的選好の下では市場均衡が過剰労働・過少余暇に陥り、税制や協調による是正が厚生を改善し得る。
+
 ## 1. 本章の要点（3行サマリー）
 
 1. ケインズが1930年に予言した「週15時間労働と余暇の増大」が米国などで実現しなかった最大の理由は、標準的な新古典派モデルが仮定する「外生的・絶対的で独立な選好」が現実と乖離しているためである。
@@ -178,11 +182,11 @@ $$U_i = \ln(c_i) - \gamma \ln(\bar{c}) + \alpha (1 - L_i)$$
 
 ### 表A：相対消費の外部性（$\gamma$）による均衡の比較
 
-| パラメータ $\gamma$ | 市場均衡の労働 $L^*$ | 社会最適の労働 $L^{**}$ | 過剰労働の乖離 ($L^* - L^{**}$) | 最適税率 $\tau^*$ | 
-| :--- | :---: | :---: | :---: | :---: | 
-| $\gamma = 0.0$（標準モデル） | $1.00$ | $1.00$ | $0.00$ | $0\%$ | 
-| $\gamma = 0.3$（中程度の地位財） | $1.00$ | $0.70$ | $+0.30$（$+42.9\%$ 過剰） | $30\%$ | 
-| $\gamma = 0.5$（強い地位財） | $1.00$ | $0.50$ | $+0.50$（$+100.0\%$ 過剰） | $50\%$ | 
+| パラメータ $\gamma$ | 市場均衡の労働 $L^*$ | 社会最適の労働 $L^{**}$ | 過剰労働の乖離 ($L^* - L^{**}$) | 最適税率 $\tau^*$ |
+| :--- | :---: | :---: | :---: | :---: |
+| $\gamma = 0.0$（標準モデル） | $1.00$ | $1.00$ | $0.00$ | $0\%$ |
+| $\gamma = 0.3$（中程度の地位財） | $1.00$ | $0.70$ | $+0.30$（$+42.9\%$ 過剰） | $30\%$ |
+| $\gamma = 0.5$（強い地位財） | $1.00$ | $0.50$ | $+0.50$（$+100.0\%$ 過剰） | $50\%$ |
 
 ### 表B：経済厚生の比較（$\gamma = 0.5, \; w = 2, \; \alpha = 1$ の場合）
 
@@ -202,3 +206,10 @@ $$U_i = \ln(c_i) - \gamma \ln(\bar{c}) + \alpha (1 - L_i)$$
    本章は、単一の巨大なDSGEモデルを構築するのではなく、新古典派標準モデルの「どの仮定を1つずつ外せば現実の消費者主義を説明できるか」を切り分けた**極めて明快なトイモデルのカタログ**になっている。
 2. **実証的識別（Identification）の難しさ**：
    付録A（家庭生産）、B（相対消費）、C（協調失敗）、D（内生的選好）はいずれも「労働時間の高止まり」という同じマクロ的事実を説明し得る。したがって、現実のデータ（欧米の労働時間差など）からどのメカニズムが支配的かを識別するには、ミクロデータや税制変更という自然実験（→ 第6章 Ohanian、第9章 Freeman）との突合が不可欠である。
+
+## 7. 著者について
+
+**ジョセフ・E・スティグリッツ（Joseph E. Stiglitz）**
+- **アカデミックな経歴**: アマースト大学卒業、マサチューセッツ工科大学（MIT）経済学Ph.D.。イェール大学、プリンストン大学、オックスフォード大学、スタンフォード大学などを経て、コロンビア大学教授（University Professor）。米国大統領経済諮問委員会（CEA）委員長や世界銀行チーフエコノミストも歴任。
+- **主要な研究分野**: 情報の経済学、マクロ経済学、公共経済学、金融市場と信用割当、開発経済学、不平等論。
+- **評判・学術的貢献**: 2001年に「情報の非対称性を持つ市場の分析」によりノーベル経済学賞を共同受賞（ジョージ・アカロフ、マイケル・スペンスと同時受賞）。また1979年にジョン・ベイツ・クラーク賞を受賞するなど、現代経済学において最も影響力のある研究者の一人である。
