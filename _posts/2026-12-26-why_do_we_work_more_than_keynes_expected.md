@@ -1,19 +1,18 @@
 ---
 layout: post
-title: "Why Do We Work More Than Keynes Expected?（全訳・解説）"
+title: 'Freeman (2008) "Why Do We Work More Than Keynes Expected?"（全訳・解説）'
 subtitle: "Richard B. Freeman (2008) — 『Revisiting Keynes』第9章"
 date: 2026-12-26
-categories: \[economics, translation, keynes, labor-economics\]
-tags: \[Keynes, Freeman, working-hours, leisure, inequality, unions, Europe-vs-US, essay\]
+categories: [economics, translation, keynes, labor-economics]
+tags: [Keynes, Freeman, working-hours, leisure, inequality, unions, Europe-vs-US, essay]
+excerpt: "1. 欧州では年間労働時間が大幅に短縮された一方、米国では長時間労働が定着している。 2. 高い所得格差、労働組合の弱体化、雇用に紐づく福利厚生、高学歴層の仕事のやりがいが要因。 3. 欧米の差は税率だけでなく、労働市場の制度・交渉力・社会保障の設計が左右している。"
 catalog:
-type: "翻訳・エッセイ（実証・制度分析）"
-author: "Richard B. Freeman"
-year: 2008
-source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 9"
-has_math_model: false
+  type: "翻訳・エッセイ（実証・制度分析）"
+  author: "Richard B. Freeman"
+  year: 2008
+  source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 9"
+  has_math_model: false
 ---
-> **編集メモ（テンプレートv16準拠）**
-> 本章は数理モデル（数式・付録）を含まない労働経済学的エッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 
 ## 1. 本章の要点（3行サマリー）
 
@@ -23,14 +22,17 @@ has_math_model: false
 
 3. 欧米の労働時間差は、単なる「税率の違い（第6章オーハニアン）」だけでなく、**労働市場の制度・交渉力・社会保障の設計**が、人々に「より多くの所得」と「より多くの余暇」のどちらを選ばせるかを大きく左右していることを示している。
 
+> **編集メモ（テンプレートv16準拠）**
+> 本章は数理モデル（数式・付録）を含まない労働経済学的エッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
+
 ## 2. 本章の論点対照表（欧州 vs. 米国の労働時間と制度）
 
-| 要因 | ヨーロッパ（短時間労働・高余暇） | アメリカ（長時間労働・高消費） | 
-| ----- | ----- | ----- | 
-| **労働時間・休暇** | 週35時間前後、長期の法定有給休暇が定着 | 年間労働時間が長く、有給休暇も短い・未消化が多い | 
-| **所得格差・昇進インセンティブ** | 賃金分布が圧縮されており、過度な長時間競争が起きにくい | 格差が大きく「勝者総取り」型。長時間労働が高い報酬に直結 | 
-| **労働組合・規制** | 組合組織率・団体交渉適用率が高く、労働時間短縮を交渉 | 組合組織率が低く、個人単位での時間短縮交渉が困難 | 
-| **社会保障・福利厚生** | 医療や年金が社会全体（普遍的）に保障 | 医療保険などが企業のフルタイム雇用に依存（辞められない・減らせない） | 
+| 要因 | ヨーロッパ（短時間労働・高余暇） | アメリカ（長時間労働・高消費） |
+| ----- | ----- | ----- |
+| **労働時間・休暇** | 週35時間前後、長期の法定有給休暇が定着 | 年間労働時間が長く、有給休暇も短い・未消化が多い |
+| **所得格差・昇進インセンティブ** | 賃金分布が圧縮されており、過度な長時間競争が起きにくい | 格差が大きく「勝者総取り」型。長時間労働が高い報酬に直結 |
+| **労働組合・規制** | 組合組織率・団体交渉適用率が高く、労働時間短縮を交渉 | 組合組織率が低く、個人単位での時間短縮交渉が困難 |
+| **社会保障・福利厚生** | 医療や年金が社会全体（普遍的）に保障 | 医療保険などが企業のフルタイム雇用に依存（辞められない・減らせない） |
 
 ## 3. 全訳：Why Do We Work More Than Keynes Expected?
 
@@ -75,3 +77,10 @@ has_math_model: false
 
 * **第3章（Stiglitz）との接続**：
   スティグリッツの「付録C（余暇の協調失敗）」で指摘された「1人では休めない問題」が、本章では「労働組合や法規制による集団的交渉」という現実の制度として具体化されている。
+
+### A.5 著者について
+
+**リチャード・B・フリーマン（Richard B. Freeman）**
+- **アカデミックな経歴**: ダートマス大学卒業、ハーバード大学経済学Ph.D.。シカゴ大学・イェール大学を経て、ハーバード大学教授（Herbert Ascherman Chair in Economics）。全米経済研究所（NBER）労働研究プログラム・ディレクターなどを歴任。
+- **主要な研究分野**: 労働経済学、労働組合・労使関係、所得格差、科学技術人材、グローバル化と労働市場制度。
+- **評判・学術的貢献**: ジェームズ・メドフとの共著 *What Do Unions Do?*（『労働組合は何をするか』）をはじめ、労働市場制度・組合・賃金格差に関する膨大な実証研究で知られる。米国の労働経済学界を代表する研究者の一人であり、各国の労働政策研究に多大な影響を与えている。

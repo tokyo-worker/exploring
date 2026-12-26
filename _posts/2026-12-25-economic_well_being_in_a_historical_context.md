@@ -1,20 +1,18 @@
 ---
 layout: post
-
-title: "Economic Well-being in a Historical Context（全訳・解説）"
+title: 'Friedman (2008) "Economic Well-being in a Historical Context"（全訳・解説）'
 subtitle: "Benjamin M. Friedman (2008) — 『Revisiting Keynes』第8章"
 date: 2026-12-26
-categories: \[economics, translation, keynes\]
-tags: \[Keynes, Friedman, economic-growth, moral-consequences, democracy, tolerance, essay\]
+categories: [economics, translation, keynes]
+tags: [Keynes, Friedman, economic-growth, moral-consequences, democracy, tolerance, essay]
+excerpt: "1. ケインズは物質的欲求が満たされれば高潔な社会へ進めると期待した。 2. 歴史的には、持続的な経済成長こそが寛容さ・機会の平等・民主主義的制度を支える基盤である。 3. 成長が停滞するとゼロサムの分配争いが激化し、社会が不寛容になりやすい。"
 catalog:
-type: "翻訳・エッセイ"
-author: "Benjamin M. Friedman"
-year: 2008
-source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 8"
-has_math_model: false
+  type: "翻訳・エッセイ"
+  author: "Benjamin M. Friedman"
+  year: 2008
+  source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 8"
+  has_math_model: false
 ---
-> **編集メモ（テンプレートv16準拠）**
-> 本章は数理モデル（数式・付録）を含まない歴史的・規範的エッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 
 ## 1. 本章の要点（3行サマリー）
 
@@ -24,13 +22,16 @@ has_math_model: false
 
 3. 逆に、たとえ絶対的な所得水準が十分に高くても、**成長が停滞した社会では「ゼロサムの分配争い」が激化**し、人々は他者に対して不寛容で排他的になりやすい。したがって、私たちが「経済成長」を求める理由は単なる物質的豊かさのためだけではない。
 
+> **編集メモ（テンプレートv16準拠）**
+> 本章は数理モデル（数式・付録）を含まない歴史的・規範的エッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
+
 ## 2. 本章の論点対照表（ケインズ vs. フリードマンの道徳的成長観）
 
-| 論点 | ケインズ（1930）の想定 | フリードマン（2008）の歴史的洞察 | 
-| ----- | ----- | ----- | 
-| **経済的動機・成長の評価** | 経済問題解決までは必要な「悪徳（卑しい情熱）」 | 物質的便益を超え、**社会の道徳的進歩を支えるエンジン** | 
-| **成長が止まった社会** | 余暇・芸術・哲学を楽しむ穏やかで高潔な定常状態 | ゼロサムゲーム化により、**不寛容・分断・排他性・民主主義の危機**が生じやすい | 
-| **絶対水準 vs. 変化率** | 所得の「絶対水準」が十分高くなれば経済問題は解決 | 人々が重視するのは水準だけでなく、**「昨日より良くなっている」という成長（変化率）** | 
+| 論点 | ケインズ（1930）の想定 | フリードマン（2008）の歴史的洞察 |
+| ----- | ----- | ----- |
+| **経済的動機・成長の評価** | 経済問題解決までは必要な「悪徳（卑しい情熱）」 | 物質的便益を超え、**社会の道徳的進歩を支えるエンジン** |
+| **成長が止まった社会** | 余暇・芸術・哲学を楽しむ穏やかで高潔な定常状態 | ゼロサムゲーム化により、**不寛容・分断・排他性・民主主義の危機**が生じやすい |
+| **絶対水準 vs. 変化率** | 所得の「絶対水準」が十分高くなれば経済問題は解決 | 人々が重視するのは水準だけでなく、**「昨日より良くなっている」という成長（変化率）** |
 
 ## 3. 全訳：Economic Well-being in a Historical Context
 
@@ -75,3 +76,10 @@ has_math_model: false
 
 * **第5章（Phelps）との接続**：
   フェルプスの「ダイナミズムと創造的な仕事が良き生を作る」という主張と、フリードマンの「成長が寛容と民主主義を支える」という主張は、ケインズの「成長後の静かな定常状態」という理想像に対する有力な対抗軸をなしている。
+
+### A.5 著者について
+
+**ベンジャミン・M・フリードマン（Benjamin M. Friedman）**
+- **アカデミックな経歴**: ハーバード大学卒業、同大学経済学Ph.D.。ケンブリッジ大学キングス・カレッジへの留学を経て、ハーバード大学教授（William Joseph Maier Professor of Political Economy）。
+- **主要な研究分野**: 金融論、金融政策、マクロ経済学、経済成長の道徳的・社会的帰結、経済思想史。
+- **評判・学術的貢献**: 金融市場とマクロ経済政策の相互作用に関する多数の理論・実証研究に加え、著書 *The Moral Consequences of Economic Growth*（2005年）で持続的成長が社会の寛容さや民主主義に与える影響を論じ、学術界・政策論壇の双方で高い評価を受けている。

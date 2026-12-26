@@ -1,20 +1,18 @@
 ---
 layout: post
-
-title: "Spreading the Bread Thin on the Butter（全訳・解説）"
+title: 'Leijonhufvud (2008) "Spreading the Bread Thin on the Butter"（全訳・解説）'
 subtitle: "Axel Leijonhufvud (2008) — 『Revisiting Keynes』第7章"
 date: 2026-12-26
-categories: \[economics, translation, keynes\]
-tags: \[Keynes, Leijonhufvud, technological-unemployment, service-economy, leisure, essay\]
+categories: [economics, translation, keynes]
+tags: [Keynes, Leijonhufvud, technological-unemployment, service-economy, leisure, essay]
+excerpt: "1. ケインズはわずかな労働を皆で分かち合う週15時間労働を予言した。 2. 実際は余暇を選ぶのではなく、教育・医療・金融などの新しいサービス雇用へ労働力が再配分された。 3. 現代の課題は労働総量の不足ではなく、スキル需要の変化と労働市場の二極化にある。"
 catalog:
-type: "翻訳・エッセイ"
-author: "Axel Leijonhufvud"
-year: 2008
-source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 7"
-has_math_model: false
+  type: "翻訳・エッセイ"
+  author: "Axel Leijonhufvud"
+  year: 2008
+  source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 7"
+  has_math_model: false
 ---
-> **編集メモ（テンプレートv16準拠）**
-> 本章は数理モデル（数式・付録）を含まないエッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 
 ## 1. 本章の要点（3行サマリー）
 
@@ -24,13 +22,16 @@ has_math_model: false
 
 3. 問題は「労働の総量が足りないこと」ではなく、技術進歩やグローバル化がもたらす**スキル需要の変化と所得分配の歪み（高所得・長時間労働層と、低所得・不安定雇用層の二極化）**にある。
 
+> **編集メモ（テンプレートv16準拠）**
+> 本章は数理モデル（数式・付録）を含まないエッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
+
 ## 2. 本章の論点対照表（ケインズの比喩 vs. レイヨンフーヴッドの観察）
 
-| 論点 | ケインズ（1930）の想定 | レイヨンフーヴッド（2008）の指摘 | 
-| ----- | ----- | ----- | 
-| **「パンにバターを薄く塗る」** | わずかな労働（週15時間）を全員で分かち合う社会 | 労働時間は均等に減らず、高生産性・長時間労働層と非正規・失業層に二極化 | 
-| **技術進歩の帰結** | 必要な財がすぐ作れるようになり、労働需要が縮小 | 製造業からサービス業・知識産業へと雇用がシフトし、総労働時間は維持 | 
-| **余暇と「経済問題」** | 生存の不安が消え、純粋な余暇の使い道が課題に | 生活コスト（住居・教育・医療等）の高騰により、中低所得層の経済的不安は存続 | 
+| 論点 | ケインズ（1930）の想定 | レイヨンフーヴッド（2008）の指摘 |
+| ----- | ----- | ----- |
+| **「パンにバターを薄く塗る」** | わずかな労働（週15時間）を全員で分かち合う社会 | 労働時間は均等に減らず、高生産性・長時間労働層と非正規・失業層に二極化 |
+| **技術進歩の帰結** | 必要な財がすぐ作れるようになり、労働需要が縮小 | 製造業からサービス業・知識産業へと雇用がシフトし、総労働時間は維持 |
+| **余暇と「経済問題」** | 生存の不安が消え、純粋な余暇の使い道が課題に | 生活コスト（住居・教育・医療等）の高騰により、中低所得層の経済的不安は存続 |
 
 ## 3. 全訳：Spreading the Bread Thin on the Butter
 
@@ -73,3 +74,10 @@ has_math_model: false
 
 * **第9章（Freeman）との接続**：
   「なぜ私たちはケインズの予想より長く働くのか？」という第9章のテーマに対し、本章は産業構造の転換（製造業からサービス業へのシフト）というマクロ的な視座を提供している。
+
+### A.5 著者について
+
+**アクセル・レイヨンフーヴッド（Axel Leijonhufvud）**
+- **アカデミックな経歴**: ルンド大学卒業、ウィスコンシン大学修士、ノースウェスタン大学経済学Ph.D.。長年にわたりカリフォルニア大学ロサンゼルス校（UCLA）教授を務めたほか（後に名誉教授）、イタリア・トレント大学教授などを歴任。
+- **主要な研究分野**: マクロ経済学、ケインズ経済学、貨幣理論、経済学説史、複雑な経済システムにおける情報と協調の失敗。
+- **評判・学術的貢献**: 1968年の主著 *On Keynesian Economics and the Economics of Keynes*（『ケインズ経済学とケインズの経済学』）により、ケインズ理論の本質を単なる「価格硬直性」ではなく「情報と市場の協調の失敗」として再解釈し、現代マクロ経済学に大きな影響を与えた（2022年逝去）。

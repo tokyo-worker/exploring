@@ -1,20 +1,18 @@
 ---
 layout: post
-
-title: "Context Is More Important Than Keynes Realized（全訳・解説）"
+title: 'Frank (2008) "Context Is More Important Than Keynes Realized"（全訳・解説）'
 subtitle: "Robert H. Frank (2008) — 『Revisiting Keynes』第10章"
 date: 2026-12-26
-categories: \[economics, translation, keynes, behavioral-economics\]
-tags: \[Keynes, Frank, context, positional-goods, expenditure-cascade, consumption-tax, essay\]
+categories: [economics, translation, keynes, behavioral-economics]
+tags: [Keynes, Frank, context, positional-goods, expenditure-cascade, consumption-tax, essay]
+excerpt: "1. ケインズは人間の幸福や意思決定において「文脈（他者との相対的比較）」が持つ力を過小評価していた。 2. 富裕層の消費が中産階級へ連鎖する「支出カスケード」により、余暇や健康が犠牲になる。 3. 累進消費税の導入がこの軍拡競争を止め、豊かな余暇を取り戻す強力な処方箋である。"
 catalog:
-type: "翻訳・エッセイ"
-author: "Robert H. Frank"
-year: 2008
-source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 10"
-has_math_model: false
+  type: "翻訳・エッセイ"
+  author: "Robert H. Frank"
+  year: 2008
+  source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 10"
+  has_math_model: false
 ---
-> **編集メモ（テンプレートv16準拠）**
-> 本章は数理モデル（数式・付録）を含まないエッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 
 ## 1. 本章の要点（3行サマリー）
 
@@ -24,14 +22,17 @@ has_math_model: false
 
 3. この「軍拡競争」を止め、ケインズが夢見た豊かな余暇と生活の質を取り戻すための最も現実的で強力な処方箋は、**貯蓄を非課税とし、消費額に応じて累進的に課税する「累進消費税（Progressive Consumption Tax）」**の導入である。
 
+> **編集メモ（テンプレートv16準拠）**
+> 本章は数理モデル（数式・付録）を含まないエッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
+
 ## 2. 本章の論点対照表（ケインズ vs. フランクの「文脈」重視の視点）
 
-| 論点 | ケインズ（1930）の想定 | フランク（2008）の指摘・処方箋 | 
-| ----- | ----- | ----- | 
-| **絶対的欲求 vs. 相対的欲求** | 絶対的欲求が満たされれば、人々は経済的競争から降りる | 「十分（enough）」の基準自体が周囲の消費水準（**文脈**）によって常に上方修正される | 
-| **不平等と消費行動** | 上位層の消費は社会全体の経済問題解決とは別問題 | **支出カスケード**：富裕層の豪華な消費が中産階級の基準を引き上げ、過剰な借金と長時間労働を誘発 | 
-| **消費財の性質** | 一般的な消費財の絶対量が増えれば幸福度も上昇 | **地位財**（家・車・スーツ等）の競争はゼロサム。**非地位財**（余暇・健康・通勤の短さ）が犠牲に | 
-| **政策処方箋** | 教育や哲学による「余暇の使い道」の学習 | **累進消費税**によって地位財の軍拡競争にブレーキをかけ、余暇と貯蓄へ資源を再配分 | 
+| 論点 | ケインズ（1930）の想定 | フランク（2008）の指摘・処方箋 |
+| ----- | ----- | ----- |
+| **絶対的欲求 vs. 相対的欲求** | 絶対的欲求が満たされれば、人々は経済的競争から降りる | 「十分（enough）」の基準自体が周囲の消費水準（**文脈**）によって常に上方修正される |
+| **不平等と消費行動** | 上位層の消費は社会全体の経済問題解決とは別問題 | **支出カスケード**：富裕層の豪華な消費が中産階級の基準を引き上げ、過剰な借金と長時間労働を誘発 |
+| **消費財の性質** | 一般的な消費財の絶対量が増えれば幸福度も上昇 | **地位財**（家・車・スーツ等）の競争はゼロサム。**非地位財**（余暇・健康・通勤の短さ）が犠牲に |
+| **政策処方箋** | 教育や哲学による「余暇の使い道」の学習 | **累進消費税**によって地位財の軍拡競争にブレーキをかけ、余暇と貯蓄へ資源を再配分 |
 
 ## 3. 全訳：Context Is More Important Than Keynes Realized
 
@@ -88,3 +89,10 @@ has_math_model: false
 
 * **第8章（Friedman）との対比**：
   フランクが「他者との同時点での比較（相対的文脈）」がもたらす負の外部性に焦点を当てたのに対し、フリードマン（第8章）は「過去との時間軸での比較（経済成長）」がもたらす道徳的な正の外部性を重視している。
+
+### A.5 著者について
+
+**ロバート・H・フランク（Robert H. Frank）**
+- **アカデミックな経歴**: ジョージア工科大学卒業、カリフォルニア大学バークレー校経済学Ph.D.。コーネル大学ジョンソン経営大学院教授（Henrietta Johnson Louis Professor of Management and Economics）。
+- **主要な研究分野**: 行動経済学、ミクロ経済学、不平等・地位財（positional goods）の経済学、進化心理学と経済行動。
+- **評判・学術的貢献**: 『勝者総取りの社会（The Winner-Take-All Society）』（フィリップ・クックとの共著）や『贅沢病（Luxury Fever）』などの著作を通じ、他者との相対的比較や外部性が消費・労働行動に与える影響を鋭く分析し、行動経済学および税制・公共政策の議論に広く影響を与えている。
