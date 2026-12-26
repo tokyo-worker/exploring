@@ -1,4 +1,5 @@
-## layout: post
+---
+layout: post
 
 title: "Context Is More Important Than Keynes Realized（全訳・解説）"
 subtitle: "Robert H. Frank (2008) — 『Revisiting Keynes』第10章"
@@ -11,7 +12,7 @@ author: "Robert H. Frank"
 year: 2008
 source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 10"
 has_math_model: false
-
+---
 > **編集メモ（テンプレートv16準拠）**
 > 本章は数理モデル（数式・付録）を含まないエッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 

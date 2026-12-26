@@ -1,4 +1,5 @@
-## layout: post
+---
+layout: post
 title: "Toward a General Theory of Consumerism（全訳・数理モデル解説）"
 subtitle: "Joseph E. Stiglitz (2008) — 『Revisiting Keynes』第3章（付録A〜Fの数理モデル完全収録）"
 date: 2026-12-24
@@ -10,7 +11,7 @@ author: "Joseph E. Stiglitz"
 year: 2008
 source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 3"
 has_math_model: true
-
+---
 ## 1. 本章の要点（3行サマリー）
 
 1. ケインズが1930年に予言した「週15時間労働と余暇の増大」が米国などで実現しなかった最大の理由は、標準的な新古典派モデルが仮定する「外生的・絶対的で独立な選好」が現実と乖離しているためである。

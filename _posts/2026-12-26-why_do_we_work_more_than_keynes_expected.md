@@ -1,5 +1,5 @@
-## layout: post
-
+---
+layout: post
 title: "Why Do We Work More Than Keynes Expected?（全訳・解説）"
 subtitle: "Richard B. Freeman (2008) — 『Revisiting Keynes』第9章"
 date: 2026-12-26
@@ -11,7 +11,7 @@ author: "Richard B. Freeman"
 year: 2008
 source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 9"
 has_math_model: false
-
+---
 > **編集メモ（テンプレートv16準拠）**
 > 本章は数理モデル（数式・付録）を含まない労働経済学的エッセイであるため、v16標準の数式展開・`\underbrace`補足・共通基準設例（表A/表B）は割愛し、「論点整理＋対照表＋全訳＋読解メモ」として構成しています。
 

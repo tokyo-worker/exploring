@@ -1,5 +1,5 @@
-## layout: post
-
+---
+layout: post
 title: "Back to the Future with Keynes（全訳・数理モデル解説）"
 subtitle: "Lee E. Ohanian (2008) — 『Revisiting Keynes』第6章（付録：新古典派成長モデルと至福点の検証）"
 date: 2026-12-26
@@ -11,7 +11,7 @@ author: "Lee E. Ohanian"
 year: 2008
 source: "Revisiting Keynes: Economic Possibilities for our Grandchildren (MIT Press), Chapter 6"
 has_math_model: true
-
+---
 ## 1. 本章の要点（3行サマリー）
 
 1. オーハニアンは、ケインズの1930年の予測（所得の飛躍的上昇と週15時間労働）を、**標準的な新古典派成長モデル（および至福点を含む効用関数）**を用いて定量的に検証する。
